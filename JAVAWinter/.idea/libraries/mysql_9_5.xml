@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="mysql-9.5">
+    <CLASSES>
+      <root url="file:///Volumes/mysql-9.5.0-macos15-arm64" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+    <jarDirectory url="file:///Volumes/mysql-9.5.0-macos15-arm64" recursive="false" />
+  </library>
+</component>
